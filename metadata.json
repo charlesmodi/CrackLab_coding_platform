@@ -1,0 +1,6 @@
+{
+  "name": "CrackLab AI",
+  "description": "AI-Powered Technical Interview Command Center & Engineering Simulator with DSA, System Design, ATS Resume JD Matcher, Code Execution, and Mock Interviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
